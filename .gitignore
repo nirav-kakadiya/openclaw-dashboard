@@ -1,5 +1,8 @@
-oauth-creds.json
-topic-names.json
-pinned.json
-node_modules/
-package-lock.json
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+.env
+
